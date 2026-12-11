@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Duel-Desktop, please cite it as below."
+type: software
+title: MuseAi-Duel-Desktop
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Dual-Muse desktop wrapper and Android launcher — two separate Muse browser instances side by side in one window."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Duel-Desktop"
+url: "https://museaibot.github.io/MuseAi-Duel-Desktop/"
+license: MIT
+keywords:
+  - android
+  - desktop
+  - desktop-app
+  - electron
+  - fedpromptly
+  - html
+  - muse-ai
+  - museai

@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Duel-Desktop&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Duel-Desktop banner" />
 # MuseAi-Duel-Desktop
+
+![MuseAi-Duel-Desktop](assets/hero.svg)
 > Dual-Muse desktop wrapper and Android launcher — two separate Muse browser instances side by side in one window.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
