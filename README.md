@@ -2,7 +2,7 @@
 
 # MuseAi-Duel-Desktop
 
-![MuseAi-Duel-Desktop](assets/hero.svg)
+
 > Dual-Muse desktop wrapper and Android launcher — two separate Muse browser instances side by side in one window.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
